@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en-IN) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6070 >>
+stream
+BT .074 .101 .212 rg /F2 33 Tf 0 Tc 1 0 0 1 38 789 Tm (Vinya P S) Tj ET
+BT .337 .181 .762 rg /F2 14 Tf 0 Tc 1 0 0 1 39 767 Tm (Software Developer) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 454 812 Tm (Bangalore, Karnataka) Tj ET
+BT .175 .208 .305 rg /F1 10.6 Tf 0 Tc 1 0 0 1 477 795 Tm (+91 8073220876) Tj ET
+BT .175 .208 .305 rg /F1 10.6 Tf 0 Tc 1 0 0 1 433 778 Tm (vinyasathish1@gmail.com) Tj ET
+BT .337 .181 .762 rg /F2 10.6 Tf 0 Tc 1 0 0 1 460 761 Tm (LinkedIn) Tj ET
+.337 .181 .762 RG 0.5 w 460 759 m 504 759 l S
+BT .337 .181 .762 rg /F2 10.6 Tf 0 Tc 1 0 0 1 521 761 Tm (GitHub) Tj ET
+.337 .181 .762 RG 0.5 w 521 759 m 557 759 l S
+.337 .181 .762 RG 1.4 w 38 744 m 557 744 l S
+BT .175 .208 .305 rg /F1 11.1 Tf 0 Tc 1 0 0 1 38 722 Tm (I\222m a BCA graduate from Kodagu University with experience building Python applications for the web) Tj ET
+BT .175 .208 .305 rg /F1 11.1 Tf 0 Tc 1 0 0 1 38 706 Tm (and desktop. My projects include a career guidance tool built with Flask and SQLite, an OpenCV image) Tj ET
+BT .175 .208 .305 rg /F1 11.1 Tf 0 Tc 1 0 0 1 38 690 Tm (processor and a photo editor with live previews.) Tj ET
+BT .337 .181 .762 rg /F2 11.2 Tf 1.2 Tc 1 0 0 1 38 660 Tm (TECHNICAL SKILLS) Tj ET
+.818 .814 .905 RG 0.7 w 185 664 m 557 664 l S
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 38 638 Tm (Languages) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 168 638 Tm (Python, SQL, JavaScript) Tj ET
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 38 620 Tm (Web development) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 168 620 Tm (HTML5, CSS3, Flask, responsive web design) Tj ET
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 38 602 Tm (Data and imaging) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 168 602 Tm (SQLite, OpenCV, Gradio, Pillow \(PIL\), Tkinter) Tj ET
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 38 584 Tm (Tools) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 168 584 Tm (Git, GitHub, Visual Studio Code, Microsoft Word, Excel and PowerPoint) Tj ET
+BT .337 .181 .762 rg /F2 11.2 Tf 1.2 Tc 1 0 0 1 38 552 Tm (PROJECTS) Tj ET
+.818 .814 .905 RG 0.7 w 125 556 m 557 556 l S
+BT .074 .101 .212 rg /F2 13.2 Tf 0 Tc 1 0 0 1 38 526 Tm (SkillBridge: AI Skill Gap Analyzer) Tj ET
+BT .275 .309 .418 rg /F1 10.5 Tf 0 Tc 1 0 0 1 498 526 Tm (August 2026) Tj ET
+BT .337 .181 .762 rg /F2 10 Tf 0 Tc 1 0 0 1 262 526 Tm (GitHub) Tj ET
+.337 .181 .762 RG 0.5 w 262 524 m 295 524 l S
+BT .337 .181 .762 rg /F2 10.4 Tf 0 Tc 1 0 0 1 38 508 Tm (Python, Flask, SQLite, HTML5, CSS3, JavaScript) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 38 489 Tm (Built a web app that compares a student\222s skills with the requirements of a chosen career. It identifies) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 38 474 Tm (missing skills, recommends W3Schools lessons and includes market insights and an admin dashboard.) Tj ET
+BT .074 .101 .212 rg /F2 13.2 Tf 0 Tc 1 0 0 1 38 444 Tm (Image Processing Application) Tj ET
+BT .275 .309 .418 rg /F1 10.5 Tf 0 Tc 1 0 0 1 511 444 Tm (May 2026) Tj ET
+BT .337 .181 .762 rg /F2 10 Tf 0 Tc 1 0 0 1 241 444 Tm (GitHub) Tj ET
+.337 .181 .762 RG 0.5 w 241 442 m 274 442 l S
+BT .337 .181 .762 rg /F2 10.4 Tf 0 Tc 1 0 0 1 38 426 Tm (Python, OpenCV, Gradio) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 38 407 Tm (Developed an interactive application for enhancing and manipulating images. Used OpenCV for image) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 38 392 Tm (processing and Gradio to make the editing controls accessible through a web interface.) Tj ET
+BT .074 .101 .212 rg /F2 13.2 Tf 0 Tc 1 0 0 1 38 362 Tm (AI Photo Editor) Tj ET
+BT .275 .309 .418 rg /F1 10.5 Tf 0 Tc 1 0 0 1 489 362 Tm (February 2026) Tj ET
+BT .337 .181 .762 rg /F2 10 Tf 0 Tc 1 0 0 1 149 362 Tm (GitHub) Tj ET
+.337 .181 .762 RG 0.5 w 149 360 m 182 360 l S
+BT .337 .181 .762 rg /F2 10.4 Tf 0 Tc 1 0 0 1 38 344 Tm (Python, Tkinter, Pillow \(PIL\)) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 38 325 Tm (Created a desktop editor with live previews for brightness, grayscale, rotation and filters. Users can open,) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 38 310 Tm (edit and save photos in multiple file formats.) Tj ET
+BT .337 .181 .762 rg /F2 11.2 Tf 1.2 Tc 1 0 0 1 38 277 Tm (EDUCATION) Tj ET
+.818 .814 .905 RG 0.7 w 132 281 m 557 281 l S
+BT .074 .101 .212 rg /F2 11.7 Tf 0 Tc 1 0 0 1 38 253 Tm (Bachelor of Computer Applications \(BCA\)) Tj ET
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 533 253 Tm (2026) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 38 237 Tm (Cauvery Degree College, Gonikoppal \267 Kodagu University) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 486 237 Tm (CGPA: 7.77/10) Tj ET
+BT .074 .101 .212 rg /F2 11.7 Tf 0 Tc 1 0 0 1 38 210 Tm (Pre-University Course \(Commerce\)) Tj ET
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 533 210 Tm (2023) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 38 194 Tm (Cauvery PU College, Virajpet) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 536 194 Tm (65%) Tj ET
+BT .074 .101 .212 rg /F2 11.7 Tf 0 Tc 1 0 0 1 38 167 Tm (SSLC \(Class X\)) Tj ET
+BT .074 .101 .212 rg /F2 10.8 Tf 0 Tc 1 0 0 1 533 167 Tm (2021) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 38 151 Tm (St. Anne\222s School, Virajpet) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 536 151 Tm (62%) Tj ET
+BT .337 .181 .762 rg /F2 11.2 Tf 1.2 Tc 1 0 0 1 38 120 Tm (CERTIFICATIONS) Tj ET
+.818 .814 .905 RG 0.7 w 172 124 m 557 124 l S
+BT .074 .101 .212 rg /F2 10.9 Tf 0 Tc 1 0 0 1 38 98 Tm (AWS Cloud Practitioner Essentials) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 450 98 Tm (Amazon Web Services) Tj ET
+BT .074 .101 .212 rg /F2 10.9 Tf 0 Tc 1 0 0 1 38 79 Tm (Cloud Essentials Knowledge Badge Assessment) Tj ET
+BT .275 .309 .418 rg /F1 10.6 Tf 0 Tc 1 0 0 1 450 79 Tm (Amazon Web Services) Tj ET
+.818 .814 .905 RG 0.7 w 38 59 m 557 59 l S
+BT .337 .181 .762 rg /F2 10.2 Tf 1.1 Tc 1 0 0 1 38 38 Tm (LANGUAGES) Tj ET
+BT .175 .208 .305 rg /F1 10.8 Tf 0 Tc 1 0 0 1 159 38 Tm (English, Kannada, Malayalam, Tamil) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [475 791 559 807] /Border [0 0 0] /A << /S /URI /URI (tel:+918073220876) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [431 774 559 790] /Border [0 0 0] /A << /S /URI /URI (mailto:vinyasathish1@gmail.com) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [458 757 506 773] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/vinya-p-s-4b27313b7/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [519 757 559 773] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vinya154) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [260 522 297 538] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vinya154/SkillBridge) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [239 440 276 456] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vinya154/image-processing-app) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [147 358 184 374] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vinya154/AI_Photo_Editor) >> >>
+endobj
+14 0 obj
+<< /Author (Vinya P S) /Title (Vinya P S - Software Developer) >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000072 00000 n 
+0000000129 00000 n 
+0000000321 00000 n 
+0000000418 00000 n 
+0000000520 00000 n 
+0000006641 00000 n 
+0000006772 00000 n 
+0000006916 00000 n 
+0000007078 00000 n 
+0000007220 00000 n 
+0000007374 00000 n 
+0000007537 00000 n 
+0000007695 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 14 0 R >>
+startxref
+7777
+%%EOF
