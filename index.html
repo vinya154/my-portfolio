@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description"
+    content="Vinya P S, a software developer in Bangalore building Python web applications and image editing tools. Explore projects, education and skills.">
+  <title>Vinya P S — Software Developer</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="3" />
+      <path d="m3 6 9 7 9-7" />
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24">
+      <path d="M21 14a9.3 9.3 0 0 1-11-11A9.3 9.3 0 1 0 21 14Z" />
+    </symbol>
+    <symbol id="sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none"
+        d="M12 .6a11.65 11.65 0 0 0-3.68 22.7c.58.1.8-.25.8-.56v-2.17c-3.24.7-3.93-1.38-3.93-1.38-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.58-.3-5.3-1.29-5.3-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.2 11.2 0 0 1 5.84 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.48-2.73 5.46-5.32 5.75.42.36.79 1.07.79 2.16v3.2c0 .32.21.67.8.56A11.65 11.65 0 0 0 12 .6Z" />
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd"
+        d="M4 1h16a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3ZM5 9h3v10H5zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm4 5v10h3v-5c0-3 3.5-3.3 3.5 0v5h3v-6.2c0-4.8-5.1-4.9-6.5-2.6V9z" />
+    </symbol>
+    <symbol id="pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.7" />
+    </symbol>
+    <symbol id="grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1.4" />
+      <rect x="14" y="3" width="7" height="7" rx="1.4" />
+      <rect x="3" y="14" width="7" height="7" rx="1.4" />
+      <rect x="14" y="14" width="7" height="7" rx="1.4" />
+    </symbol>
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M3.5 15v4a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-4" />
+    </symbol>
+    <symbol id="code" viewBox="0 0 24 24">
+      <path d="m6.5 6-5 6 5 6m11-12 5 6-5 6M15 3l-6 18" />
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M5 19 19 5" />
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="2" />
+      <path d="M15.5 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2" />
+    </symbol>
+    <symbol id="star" viewBox="0 0 32 32">
+      <path fill="currentColor" stroke="none" d="M16 0Q18 14 32 16 18 18 16 32 14 18 0 16 14 14 16 0" />
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Vinya, home"><img src="assets/mark.svg" alt="">Vinya P S<span>.</span></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#myworks">My Works</a>
+        <a href="#education">Education</a>
+      </nav>
+      <div class="controls">
+        <button class="icon-btn" id="theme" aria-label="Switch to dark mode"><svg>
+            <use href="#moon" />
+          </svg></button>
+        <a href="#contact" class="btn talk"><svg>
+            <use href="#mail" />
+          </svg>Let’s Talk</a>
+        <button id="menu" class="icon-btn" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
+
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M3 6H21 M3 12H21 M3 18H21" />
+          </svg>
+
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" aria-label="Home">
+      <div class="wrap hero">
+        <div class="intro">
+          <div class="status"><i></i>Open to work</div>
+          <h1>Hi, I’m <span>Vinya P S<svg viewBox="0 0 320 23" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M4 19Q125 -4 310 12Q205 8 108 20" />
+              </svg></span></h1>
+          <p class="role">Software Developer<span aria-hidden="true"></span></p>
+          <p class="summary">I build responsive web applications and image editing tools with Python, Flask, JavaScript,
+            and OpenCV.</p>
+          <div class="actions">
+            <a class="btn" href="#projects"><svg>
+                <use href="#grid" />
+              </svg>View Projects</a>
+            <a class="btn outline" href="assets/Vinya-PS-Resume.pdf" download><svg>
+                <use href="#download" />
+              </svg>Download CV</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/vinya154" target="_blank" rel="noopener" aria-label="GitHub"><svg>
+                <use href="#github" />
+              </svg></a>
+            <a href="https://www.linkedin.com/in/vinya-p-s-4b27313b7/" target="_blank" rel="noopener"
+              aria-label="LinkedIn"><svg>
+                <use href="#linkedin" />
+              </svg></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinyasathish1@gmail.com" target="_blank"
+              rel="noopener noreferrer" aria-label="Email Vinya">
+              <svg>
+                <use href="#mail" />
+              </svg>
+            </a>
+            <span><svg>
+                <use href="#pin" />
+              </svg>Bangalore, India</span>
+          </div>
+        </div>
+        <div class="art">
+          <div class="orbit"></div>
+          <div class="disc"></div>
+          <img class="portrait" src="assets/avatar.png" fetchpriority="high"
+            alt="Illustrated developer avatar in a lavender hoodie holding a laptop">
+          <div class="tile py"><img src="assets/python.svg" alt="Python"></div>
+          <div class="tile js"><img src="assets/javascript.svg" alt="JavaScript"></div>
+          <div class="tile code" aria-hidden="true"><svg>
+              <use href="#code" />
+            </svg></div>
+          <svg class="spark s1" aria-hidden="true">
+            <use href="#star" />
+          </svg>
+          <svg class="spark s2" aria-hidden="true">
+            <use href="#star" />
+          </svg>
+          <svg class="spark s3" aria-hidden="true">
+            <use href="#star" />
+          </svg>
+          <i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i>
+        </div>
+      </div>
+      <a class="scroll" href="#profile"><i></i>Scroll to explore</a>
+    </section>
+    <section id="profile" class="block">
+      <div class="wrap split reveal">
+        <div>
+          <p class="label">Profile</p>
+          <h2>About me<span>.</span></h2>
+        </div>
+        <div class="bio">
+          <p>I’m Vinya, a software developer based in Bangalore, Karnataka. I graduated from Kodagu University with a
+            Bachelor of Computer Applications in 2026.</p>
+          <p>My projects started with a simple question: how can I make a complex task easier? I’ve built tools that let
+            people preview photo edits as they work and help students decide which skills to learn next.</p>
+          <p>I’m looking for my first software development role, where I can learn from a team and contribute to web
+            applications.</p>
+          <div class="languages"><strong>Languages</strong> English, Kannada, Malayalam, Tamil</div>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="block tint">
+      <div class="wrap reveal">
+        <p class="label">Skills</p>
+        <h2>My toolkit<span>.</span></h2>
+        <div class="toolkit">
+          <article>
+            <h3>Programming &amp; data</h3>
+            <p>Python · JavaScript · SQL · SQLite</p>
+          </article>
+          <article>
+            <h3>Web development</h3>
+            <p>HTML5 · CSS3 · Flask · Responsive design</p>
+          </article>
+          <article>
+            <h3>Imaging &amp; interfaces</h3>
+            <p>OpenCV · Gradio · Pillow · Tkinter</p>
+          </article>
+          <article>
+            <h3>Development &amp; productivity</h3>
+            <p>Git · GitHub · VS Code · Word · Excel · PowerPoint</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="block">
+      <div class="wrap reveal">
+        <p class="label">Projects</p>
+        <h2>Selected work<span>.</span></h2>
+        <div class="projects" id="github-projects">
+          <article>
+            <div class="cover bridge" aria-hidden="true">
+              <div class="chart"><b>SkillBridge</b><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="details">
+              <time datetime="2026-08">August 2026</time>
+              <h3>SkillBridge</h3>
+              <p>A skill gap analyzer that compares a student’s current skills with the requirements of a target career.
+              </p>
+              <div class="extra" hidden>
+                <p>The results highlight missing skills and suggest relevant W3Schools lessons. Students can also
+                  explore job market insights, and administrators have a dedicated dashboard.</p>
+              </div>
+              <p class="stack">Python · Flask · SQLite · JavaScript</p>
+              <a href="https://github.com/vinya154/SkillBridge" target="_blank" rel="noopener"><svg>
+                  <use href="#github" />
+                </svg>GitHub</a>
+            </div>
+          </article>
+          <article>
+            <div class="cover imaging" aria-hidden="true">
+              <div class="landscape"></div>
+            </div>
+            <div class="details">
+              <time datetime="2026-05">May 2026</time>
+              <h3>Image Processing App</h3>
+              <p>An interactive web app for enhancing and manipulating images with OpenCV.</p>
+              <div class="extra" hidden>
+                <p>I used Gradio to connect a browser interface to Python image processing functions. This gave me a way
+                  to test how different operations affect the same image without changing the code each time.</p>
+              </div>
+              <p class="stack">Python · OpenCV · Gradio</p>
+              <a href="https://github.com/vinya154/image-processing-app" target="_blank" rel="noopener"><svg>
+                  <use href="#github" />
+                </svg>GitHub</a>
+            </div>
+          </article>
+          <article>
+            <div class="cover editor" aria-hidden="true">
+              <div class="landscape"></div>
+              <div class="sliders"><i></i><i></i><i></i></div>
+            </div>
+            <div class="details">
+              <time datetime="2026-02">February 2026</time>
+              <h3>AI Photo Editor</h3>
+              <p>A desktop photo editor with a live preview for brightness, rotation, grayscale, and filters.</p>
+              <div class="extra" hidden>
+                <p>I built the desktop interface with Tkinter and used Pillow for image transformations. Users can open
+                  a photo, preview changes, and save the result in a choice of file formats.</p>
+              </div>
+              <p class="stack">Python · Tkinter · Pillow</p>
+              <a href="https://github.com/vinya154/AI_Photo_Editor" target="_blank" rel="noopener"><svg>
+                  <use href="#github" />
+                </svg>GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="myworks" class="block">
+      <div class="wrap reveal">
+        <p class="label">Portfolio</p>
+
+        <h2>My Works<span>.</span></h2>
+
+        <p>Explore my creative work and designs.</p>
+
+        <div class="works-container">
+          <!-- Add your works here -->
+        </div>
+      </div>
+    </section>
+    <section id="education" class="block tint">
+      <div class="wrap split reveal">
+        <div>
+          <p class="label">Education</p>
+          <h2>Academic background<span>.</span></h2>
+        </div>
+        <div class="history">
+          <article><time>2026</time>
+            <div>
+              <h3>Bachelor of Computer Applications</h3>
+              <p>Cauvery Degree College, Gonikoppal · Kodagu University</p><strong>CGPA: 7.77/10</strong>
+            </div>
+          </article>
+          <article><time>2023</time>
+            <div>
+              <h3>Pre-University Course · Commerce</h3>
+              <p>Cauvery PU College, Virajpet</p><strong>65%</strong>
+            </div>
+          </article>
+          <article><time>2021</time>
+            <div>
+              <h3>SSLC · Class X</h3>
+              <p>St. Anne’s School, Virajpet</p><strong>62%</strong>
+            </div>
+          </article>
+          <h3>Certifications</h3>
+          <p>Amazon Web Services (AWS)</p>
+          <ul>
+            <li>AWS Cloud Practitioner Essentials</li>
+            <li>Cloud Essentials Knowledge Badge Assessment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="block">
+      <div class="wrap reveal">
+        <p class="label">Contact</p>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Have a role or a project in mind? I’d love to hear from you.</p>
+        <div class="email"><a href="mailto:vinyasathish1@gmail.com">vinyasathish1@gmail.com</a><button id="copy-email"
+            class="icon-btn" aria-label="Copy email address"><svg>
+              <use href="#copy" />
+            </svg></button></div>
+        <span id="feedback" role="status"></span>
+      </div>
+    </section>
+  </main>
+ <footer>
+    <div class="wrap">
+
+        <span>© 2026 Vinya P S|All rights reserved.</span>
+
+        <div class="socials footer-socials">
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/vinyaa_ps/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2">
+                    <rect x="3" y="3" width="18"
+                          height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1"
+                            fill="currentColor" stroke="none"/>
+                </svg>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/vinya-p-s-4b27313b7"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <svg><use href="#linkedin"/></svg>
+            </a>
+
+        </div>
+
+        <a href="#home">Back to top ↑</a>
+
+    </div>
+</footer>
+  <dialog aria-labelledby="project-title"><button class="icon-btn" aria-label="Close project"><svg>
+        <use href="#close" />
+      </svg></button>
+    <div id="project-body"></div>
+  </dialog>
+</body>
+
+</html>
